@@ -318,3 +318,58 @@ main { display: block; }
   .rule-list li { grid-template-columns: 28px minmax(0, 1fr); gap: 6px; }
   .rule-list li::before { width: 28px; }
 }
+
+.detail-card--sponsors {
+  min-height: 220px;
+  height: 220px;
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  align-items: start;
+  overflow: hidden;
+  padding: 22px;
+}
+
+.detail-card:nth-child(3) {
+  min-height: 220px;
+  height: 220px;
+  align-items: center;
+}
+
+@media (max-width: 767px) {
+  .detail-card--sponsors {
+    height: auto;
+    min-height: 190px;
+  }
+
+  .detail-card:nth-child(3) {
+    height: auto;
+    min-height: 190px;
+  }
+}
+
+@media (max-width: 520px) {
+  .detail-card--sponsors {
+    grid-template-columns: 44px minmax(0, 1fr);
+    min-height: 180px;
+    padding: 18px 14px;
+  }
+
+  .sponsor-logo-grid {
+    gap: 6px;
+  }
+
+  .sponsor-logo-item {
+    height: 118px;
+    padding: 6px;
+  }
+
+  .sponsor-logo-item img {
+    height: 78px;
+    max-height: 78px;
+  }
+
+  .sponsor-logo-item small {
+    font-size: 7px;
+    letter-spacing: .5px;
+  }
+}
