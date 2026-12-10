@@ -21,11 +21,11 @@ export default function EventDetails() {
               <div><span>{label}</span>{label === 'Sponsors' ? (
                 <div className="sponsor-logo-grid">
                   <div className="sponsor-logo-item">
-                    <strong className="sponsor-name">Latumi</strong>
+                    <img src="/images/latumi-logo.png" alt="Latumi logo" loading="lazy" />
                     <small>Co-powered by</small>
                   </div>
                   <div className="sponsor-logo-item">
-                    <strong className="sponsor-name">Big Bites</strong>
+                    <img src="/images/big-bites-logo.png" alt="Big Bites logo" loading="lazy" />
                     <small>Gifting Sponsor</small>
                   </div>
                 </div>
