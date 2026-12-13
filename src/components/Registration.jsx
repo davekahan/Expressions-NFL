@@ -7,7 +7,7 @@ export const GENERAL_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSd1-Rs
 
 export default function Registration() {
   const cards = [
-    { title: 'CNC Registration', label: 'Clubs & Committees', description: 'For students representing their Clubs and Committees.', url: CNC_FORM_URL, icon: Building2 },
+    { title: 'CNC Registration', label: 'Clubs & Committees', description: 'For CNC teams representing Clubs and Committees. Every team must include at least 1 junior.', url: CNC_FORM_URL, icon: Building2 },
     { title: 'General Registration', label: 'Individual Entry', description: 'For participants registering outside Clubs and Committees.', url: GENERAL_FORM_URL, icon: UserRound },
   ]
 

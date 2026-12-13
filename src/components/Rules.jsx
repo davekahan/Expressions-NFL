@@ -5,6 +5,7 @@ import SectionHeading from './SectionHeading'
 const cncRules = [
   'Each team must consist of exactly 6 members.',
   'The team must include at least 2 seniors.',
+  'Every CNC team must have at least 1 junior in the team.',
   'The team must include at least 1 female participant.',
   'If a CNC does not have enough players, it may include ONE or at max TWO NCNC player only with prior permission from the Expressions Coordinator.',
   'Every player must represent Any One CNC only.',
